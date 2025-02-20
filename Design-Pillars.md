@@ -1,0 +1,13 @@
+Playnub has 3 design pillars, which contributors should refer to when considering a new addition to the plugin:
+- **Simple**
+	- Tools should be easy to operate in any project. Whenever possible, the backend should take care of the gritty details and expose only the interfaces most useful to a developer.
+	- Using classes should be as easy as adding it as a variable in a script or instantiating it as a node in a scene, depending on the context.
+	- Documentation should provide a clear idea of what something does, and examples and references when applicable.
+- **Modular**
+	- Most, if not all, parts of Playnub should be optional. Integral parts of the project should be obvious and marked as such.
+	- Classes and tools should have synergies, emergent or intentional, that allow them to be even more useful combined.
+	- Classes and tools should be project-agnostic. Any and all parts of Playnub should be applicable to a game project.
+- **Powerful**
+	- Classes and tools should enable developers to prototype and iterate on what they envision with as few compromises as possible.
+	- Classes and tools should be able to change in ways that are reflected immediately, at editor time or at runtime, or ideally, both.
+	- Classes and tools should not be a bottleneck for performance, and give options to reduce workload when possible for an expensive operation.
