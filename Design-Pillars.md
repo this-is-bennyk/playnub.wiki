@@ -1,4 +1,4 @@
-Playnub has 3 design pillars, which contributors should refer to when considering a new addition to the plugin:
+Playnub has 3 design pillars, which contributors must refer to when considering a new addition to the plugin:
 - **Simple**
 	- Tools should be easy to operate in any project. Whenever possible, the backend should take care of the gritty details and expose only the interfaces most useful to a developer.
 	- Using classes should be as easy as adding it as a variable in a script or instantiating it as a node in a scene, depending on the context.
