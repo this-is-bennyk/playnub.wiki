@@ -1,3 +1,3 @@
 ## Plugin Design
 
-Design Pillars
+[Design Pillars](https://github.com/this-is-bennyk/playnub/wiki/Design-Pillars)
