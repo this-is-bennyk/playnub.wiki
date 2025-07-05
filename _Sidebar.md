@@ -4,7 +4,7 @@
 
 ## Translations
 
-DISCLAIMER: Machine-learning translations done with [Kagi Translate](https://translate.kagi.com).
+DISCLAIMER: Translations provided by machine learning services ([Kagi Translate](https://translate.kagi.com), [DeepL](https://www.deepl.com/en/translator), [Google Translate](https://translate.google.com), and [Microsoft Translator](https://www.bing.com/translator)). Please provide pull requests for changes to these translations.
 
 [English (Template)](https://github.com/this-is-bennyk/playnub/wiki/English-(Template))  
 [Deutsch (WIP)](https://github.com/this-is-bennyk/playnub/wiki/Deutsch)  
