@@ -18,4 +18,8 @@ Das Befehlsmuster ist für die Spieleentwicklung äußerst wichtig. Viele Aktion
 
 # Aktionsprozessor (ActionProcessor)
 
+Verwaltet die Sammlung und Verarbeitung von Aktionslisten in Aktualisierungsschleifen.
 
+Das manuelle Erstellen, Ausführen, Organisieren und Verflechten diskreter und kontinuierlicher Logik in den Aktualisierungsschleifen eines Spielobjekts (z. B. Godots Node und Node._process / Node._physics_process) ist stets umständlich. Der Aktionsprozessor vereinfacht dies, indem er die Aktualisierungsschleifen mithilfe von Aktionslisten abstrahiert und die Manipulation komplexer Logik auf die zuvor genannten Weisen ermöglicht, indem er Aktionen jeglicher Art zu diesen hinzufügt.
+
+Man kann dies als eine "Aktor"-Klasse betrachten, ähnlich wie in anderen Spiel-Engines, aber im Gegensatz zu den Aktoren in anderen Engines ist ein "Aktionsprozessor" generischer und kann auf Objekte angewendet werden, die nicht notwendigerweise Teil der sichtbaren oder hörbaren Spielwelt sind (z. B. Spielsysteme, Spiel-Benutzeroberflächen usw.).
